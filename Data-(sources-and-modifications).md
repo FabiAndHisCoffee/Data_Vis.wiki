@@ -14,8 +14,8 @@ Because we wanted to map each institution at their geographic location we used a
 This Data can be found here: ------------TODO---------------  
 
 # Map 2 (Research funding per state (right side))
-We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)
-we then took the average of the 3 years (2015,2016,2017)
+We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)  
+We then took the average of the 3 years (2015,2016,2017)
 
 # Running bar char
 Our goal was to show how the number of running projects changed in each state over the years.  
