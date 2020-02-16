@@ -13,8 +13,8 @@ We then used the groupBy function in python to count how many projects each inst
 Because we wanted to map each institution at their geographic location we used additional data to map each institution to their coordinate.
 This Data can be found here: ------------TODO---------------  
 
-#Map 2 (Research funding per state (right side))
-We found additional data for this here : ----------------TODO-------------
+# Map 2 (Research funding per state (right side))
+We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)
 we then took the average of the 3 years (2015,2016,2017)
 
 # Running bar char
