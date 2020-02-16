@@ -17,13 +17,13 @@ This Data can be found here: ------------TODO---------------
 We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)  
 We then took the average of the 3 years (2015,2016,2017)
 
-# Running bar char
+# Running bar chart
 Our goal was to show how the number of running projects changed in each state over the years.  
 We merged the file which contained the project, their institutions, starting year and end year (extracted_project_data -----------TODO----------) with our file that mapped institutions to states.
    
 ##  Handling missing data 
 We noticed that a lot of projects did not have a starting year and/or ending year.  
---TODO      Fach geschwaffel---------------   
+--TODO     ----- Fach geschwaffel---------------   
 
 When there is no ending year given, we assumed that these projects are still running.  
 When there is no starting year, we assumed that they started before Gepris kept track of the data (so before 1987).  
