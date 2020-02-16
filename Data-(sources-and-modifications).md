@@ -1,5 +1,5 @@
 # Introduction  
-In this part of the wiki we want to explain how we modified our data to fit our goal.
+In this part of the wiki we want to explain how we modified our data to fit our initial question (see [Design process](http://enote.space/project_team/summary.html))
 
 # Starting-point
 
@@ -17,11 +17,22 @@ This Data can be found here: ------------TODO---------------
 We found additional data for this here : ----------------TODO-------------
 we then took the average of the 3 years (2015,2016,2017)
 
-# Running bar char:
+# Running bar char
+Our goal was to show how the number of running projects changed in each state over the years.  
+We merged the file which contained the project, their institutions, starting year and end year (extracted_project_data -----------TODO----------) with our file that mapped institutions to states.
+   
+##  Handling missing data 
+We noticed that a lot of projects did not have a starting year and/or ending year.  
+--TODO      Fach geschwaffel---------------   
 
-# Handling missing data
+When there is no ending year given, we assumed that these projects are still running.  
+When there is no starting year, we assumed that they started before Gepris kept track of the data (so before 1987).  
+## Counting how many projects each state had running in each year  
+We used pythons groupBy function to count how many projects in each year started in a given year.  
+We used the same function for the end years.  
+Now we merge these to files into a file that contained Name of state, year, number of projects started, number of projects ended.  
+Now for each state we started at the first year (were projects were recorded) and added the number of projects to the next year and subtracted how many projects ended:  
+For Example: **number_of_projects_running_1988** =**number_of_projects_started_1987** - **number_of_projects_ended_1987** + **number_of_projects_started_1988**  
 
-Remove row, when 'funding_start_year' empty
--unfortunatley we can not use this data
-
+Note to missing data: if there was no starting year we added the quantity of these projects to each year for the state.  
 For 'funding_end_year' we insert 2020 if data is missing, because we assume that the projects are still being funded 
