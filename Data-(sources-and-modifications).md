@@ -7,7 +7,7 @@ We started with our CSV-Data from Assignment 2.
 In this csv each institution was mapped to a german state with the help of their address (city). 
 The file we used for merging can be found here: [City to Bundesland](https://github.com/andrena/java8-workshop/blob/master/demos/Liste-Staedte-in-Deutschland.csv)
 
-# Map 1 (Number of projects per institution (left side))
+# Map 1 (Number of projects per institution)
 For the maps we used a geojson file of Germany, which can be found here: [Germany.geojson](https://github.com/isellsoap/deutschlandGeoJSON)  
 We then used the groupBy function in python to count how many projects each institution has in the total data set.   
 Because we wanted to map each institution at their geographic location we used additional data to map each institution to their coordinate.
@@ -15,7 +15,8 @@ This Data can be found here: ------------TODO---------------
 
 # Map 2 (Research funding per state (right side))
 We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)  
-We then took the average of the 3 years (2015,2016,2017)
+We then took the average of the 3 years (2015,2016,2017) and mapped it to each state.  
+
 
 # Running bar chart
 Our goal was to show how the number of running projects changed in each state over the years.  
@@ -23,7 +24,6 @@ We merged the file which contained the project, their institutions, starting yea
    
 ##  Handling missing data 
 We noticed that a lot of projects did not have a starting year and/or ending year.  
---TODO     ----- Fach geschwaffel---------------   
 
 When there is no ending year given, we assumed that these projects are still running.  
 When there is no starting year, we assumed that they started before Gepris kept track of the data (so before 1987).  
