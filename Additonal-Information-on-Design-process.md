@@ -15,4 +15,3 @@ lisations. This leads to a slim looking website with basic text blocks and a bit
 for the graphs. The headline is just for navigation between our booth sides. The first site is
 the main page that includes the graphs and explanaitions. The second is a short summary
 about the vision for the project. We decided to style the website with [Bootstrap](https://getbootstrap.com/) which is a simple Frontend-CSS-Framework.
-
