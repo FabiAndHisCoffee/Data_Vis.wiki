@@ -1,5 +1,5 @@
 # Choice of Visualizations
-The question we wanted to tackle is highly related to geographically data. That leads to
+The question we wanted to tackle is highly related to geographical data. That leads to
 the conclusion that a map is the right visualisation tool for us. We had multiple coloring
 iterations on the first map (the left one) because we got helpful feedback from our fellow
 student Nils Hutmacher. The next step was to create a visualisation which works with time
