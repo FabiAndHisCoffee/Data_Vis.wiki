@@ -10,6 +10,5 @@ Unedited protocols form each person
 darstellt"  
 "Ein Stop-Button wäre beim Bar-Chart notwendig um anomalien genauer betrachten
 zu können"  
-"Die Domain-Problem-Characterization wurde als zufriedenstellend beantwortet emp-
-funded"  
+"Die Domain-Problem-Characterization wurde als zufriedenstellend beantwortet empfunden"
 ## 
