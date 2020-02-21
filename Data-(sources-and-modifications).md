@@ -11,7 +11,7 @@ The file we used for merging can be found here: [City to Bundesland](https://git
 For the maps we used a geojson file of Germany, which can be found here: [Germany.geojson](https://github.com/isellsoap/deutschlandGeoJSON)  
 We then used the groupBy function in python to count how many projects each institution has in the total data set.   
 Because we wanted to map each institution at their geographic location we used additional data to map each institution to their coordinate.
-This Data can be found here: ------------TODO---------------  
+We used the Rest API and openstreetmap for this: We linked each institution address to their geographic location. 
 
 # Map 2 (Research funding per state (right side))
 We found additional data for this here : [Research Funding per state](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Forschung-Entwicklung/Tabellen/fue-ausgaben-bip-zeitreihe.html)  
